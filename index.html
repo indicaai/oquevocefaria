@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O Que Você Faria? · achadinhos de segurança</title>
+<meta name="description" content="Os objetos que aparecem nas histórias de suspense do canal O Que Você Faria?: câmera, olho mágico, babá eletrônica, lanterna e mais.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#0d0f10;--card:#16191b;--ink:#f1ede4;--muted:#a9a397;--line:#2a2f31;--acc:#f2c14e;--acc2:#e0a82e;--soft:#1d2224;--teal:#2c6e6a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 40px}
+header{text-align:center;padding:28px 0 12px}
+.logo{width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#3a3222,#111);border:2px solid var(--acc);display:grid;place-items:center;font-size:34px;margin:0 auto 10px}
+h1{margin:0;font-size:1.6rem;line-height:1.2;color:var(--acc)}
+.handle{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+.tag{margin:8px 0 0;font-size:1.05rem}
+.aviso{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;font-size:.92rem}
+.aviso p{margin:0}.aviso p+p{margin-top:6px}
+.publi{display:inline-block;background:var(--acc);color:#111;font-weight:800;font-size:.75rem;border-radius:6px;padding:1px 6px;margin-right:6px;letter-spacing:.02em}
+input[type=search]{width:100%;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;background:var(--card);color:var(--ink);margin:16px 0 4px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.topo{display:flex;gap:12px;align-items:flex-start}
+.ic{flex:none;width:48px;height:48px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:26px}
+.card h3{margin:0;font-size:1.05rem;line-height:1.3}
+.vid{margin:2px 0 0;color:var(--acc2);font-size:.82rem}
+.card p.pq{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.btns{display:flex;gap:8px;margin-top:12px}.btns a{flex:1 1 0;min-width:0}
+.btns a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 4px;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;text-align:center;line-height:1.15}
+.s{background:#c2410c}.m{background:#1e3a8a}.a{background:#374151}
+.btns a:active{opacity:.85}
+.embreve{margin-top:12px;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:.9rem}
+#vazio{display:none;text-align:center;color:var(--muted);padding:24px 0}
+footer{margin-top:24px;font-size:.85rem;color:var(--muted);text-align:center}
+@media(min-width:480px){.btns a{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo" role="img" aria-label="Logotipo do O Que Você Faria?: vela acesa">🕯️</div>
+<h1>O Que Você Faria?</h1>
+<p class="handle">TikTok @oquevocefaria.br · Instagram @oqu.evocefaria · YouTube @oquevocefaria-l2u</p>
+<p class="tag">Achadinhos de segurança: os objetos que aparecem nas histórias</p>
+</header>
+
+
+<input type="search" id="q" placeholder="Buscar produto ou história" aria-label="Buscar produto ou história" autocomplete="off">
+
+<main id="lista" aria-live="polite"></main>
+<p id="vazio">Nenhum produto encontrado.</p>
+
+<footer>Links de afiliado: o canal pode ganhar comissão, sem custo extra para você. As histórias são ficção, feitas com IA, e nenhum produto garante proteção; em perigo, ligue 190. © O Que Você Faria?</footer>
+</div>
+
+<script id="dados" type="application/json">[{"id":"camera-wifi","tema":"Câmera","video":"A vizinha do 302 · O elevador · O Pix","nome":"Câmera Wi-Fi com visão noturna","icone":"📹","porque":"Mostra no celular o que acontece em casa, até no escuro. Veja se grava em cartão de memória e se o aplicativo é em português.","links":{"shopee":{"url":"https://s.shopee.com.br/5qAB9H7NzG","afiliado":true},"mercadolivre":{"url":"https://meli.la/1yVEMKb","afiliado":true}}},{"id":"baba-eletronica","tema":"Babá eletrônica","video":"A babá eletrônica","nome":"Babá eletrônica com vídeo","icone":"👶","porque":"Tela própria e visão noturna para ver o quarto sem levantar. Prefira modelo com áudio nos dois sentidos.","links":{"shopee":{"url":"https://s.shopee.com.br/5fqkwy81KF","afiliado":true},"mercadolivre":{"url":"https://meli.la/1ccfYEs","afiliado":true}}},{"id":"olho-magico","tema":"Olho mágico","video":"A vizinha do 302 · O segredo do 302","nome":"Olho mágico digital com tela","icone":"🚪","porque":"Mostra quem está no corredor numa telinha, sem encostar o olho na porta. Confira a espessura da porta antes de comprar.","links":{"shopee":{"url":"https://s.shopee.com.br/6An1Xt67JM","afiliado":true},"mercadolivre":{"url":"https://meli.la/2sHCcAD","afiliado":true}}},{"id":"campainha-camera","tema":"Campainha","video":"O Pix","nome":"Campainha com câmera e interfone no celular","icone":"🔔","porque":"Atende quem tocou pelo celular, com vídeo, sem abrir a porta. Veja se precisa de fio ou se funciona com bateria.","links":{"shopee":{"url":"https://s.shopee.com.br/60TbLa6keL","afiliado":true},"mercadolivre":{"url":"https://meli.la/2siqtJk","afiliado":true}}},{"id":"fechadura-digital","tema":"Fechadura","video":"O segredo do 302","nome":"Fechadura digital com senha e biometria","icone":"🔐","porque":"Abre por senha ou digital, sem chave para emprestar. Confira se serve na sua porta e se tem chave de emergência.","links":{"shopee":{"url":"https://s.shopee.com.br/6VPrwV4qdS","afiliado":true},"mercadolivre":{"url":"https://meli.la/1aZFKPh","afiliado":true}}},{"id":"lanterna","tema":"Lanterna","video":"O farol · O acampamento · A babá eletrônica","nome":"Lanterna recarregável de LED","icone":"🔦","porque":"Carrega no USB, sem pilha. Boa para a gaveta da cozinha, o carro e o acampamento.","links":{"shopee":{"url":"https://s.shopee.com.br/8fUMWWQFJr","afiliado":true},"mercadolivre":{"url":"https://meli.la/1ySyGak","afiliado":true}}},{"id":"luminaria-emergencia","tema":"Luz de emergência","video":"A vizinha do 302","nome":"Luminária de emergência","icone":"💡","porque":"Fica na tomada e acende sozinha quando a luz acaba. A cena do primeiro vídeo, só que com luz.","links":{"shopee":{"url":"https://s.shopee.com.br/8VAwKDQseq","afiliado":true},"mercadolivre":{"url":"https://meli.la/1oAz6LQ","afiliado":true}}},{"id":"power-bank","tema":"Bateria","video":"A vizinha do 302 · A corrida","nome":"Carregador portátil (power bank)","icone":"🔋","porque":"Para o celular não morrer nos 2%. Veja a capacidade em mAh e se carrega pelo cabo do seu celular.","links":{"shopee":{"url":"https://s.shopee.com.br/8KrW7uRVzp","afiliado":true},"mercadolivre":{"url":"https://meli.la/2aDFNSV","afiliado":true}}}]</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('dados').textContent);
+var L=[["shopee","Shopee","s"],["mercadolivre","Mercado Livre","m"],["amazon","Amazon","a"]];
+var el=document.getElementById('lista'),vz=document.getElementById('vazio'),q=document.getElementById('q');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function draw(){
+var t=norm(q.value.trim()),h='',n=0;
+D.forEach(function(p){
+if(t&&norm(p.nome+' '+p.video+' '+p.tema+' '+p.porque).indexOf(t)<0)return;
+n++;
+var b='';
+L.forEach(function(l){
+var k=p.links[l[0]];if(!k||k.afiliado!==true||!k.url)return;
+b+='<a class="'+l[2]+'" href="'+esc(k.url)+'" target="_blank" rel="noopener sponsored" aria-label="'+esc(p.nome)+' na '+l[1]+' (abre em nova aba)">'+l[1]+'</a>';
+});
+h+='<article class="card"><div class="topo"><div class="ic" role="img" aria-label="Ícone: '+esc(p.nome)+'">'+p.icone+'</div><div><h3>'+esc(p.nome)+'</h3><p class="vid">Aparece em: '+esc(p.video)+'</p><p class="pq">'+esc(p.porque)+'</p></div></div>'+
+(b?'<div class="btns">'+b+'</div>':'<div class="embreve">Link em breve</div>')+'</article>';
+});
+el.innerHTML=h;vz.style.display=n?'none':'block';
+}
+q.addEventListener('input',draw);
+draw();
+})();
+</script>
+</body>
+</html>
